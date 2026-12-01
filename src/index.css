@@ -1,0 +1,282 @@
+@import "tailwindcss";
+
+@theme {
+  /* Co2.is Color Palette */
+  --color-paper-white: #ffffff;
+  --color-editorial-ink: #181b22;
+  --color-soft-canvas: #f9f9f9;
+  --color-washed-gray: #f5f5f5;
+  --color-rule-gray: #d9d9d9;
+  --color-charcoal-surface: #1f232d;
+  --color-muted-steel: #8b8d90;
+  --color-cyan-wash: #dff9ff;
+  --color-mint-wash: #dbffe7;
+  --color-climate-blue: #4098ff;
+  --color-land-teal: #00b595;
+  --color-community-violet: #5077ff;
+  --color-market-orange: #ff7b1b;
+  --color-cross-action-purple: #a545e0;
+  --color-signal-yellow: #f8e645;
+
+  /* Co2.is Font Families */
+  --font-display: 'Gt Alpina Standard', 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Gt Alpina Standard', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Abacaxilatinweb', 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-nav: 'Abacaxilatin', 'Abacaxilatinweb', 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Co2.is Type Scale */
+  --text-meta-label: 0.875rem;
+  --text-meta-label--line-height: 1.32;
+  --text-nav: 1rem;
+  --text-nav--line-height: 1.32;
+  --text-body: 1.125rem;
+  --text-body--line-height: 1.5;
+  --text-body-count: 1.125rem;
+  --text-body-count--line-height: 1.5;
+  --text-eyebrow-heading: 1.25rem;
+  --text-eyebrow-heading--line-height: 1.08;
+  --text-system-heading: 1.625rem;
+  --text-system-heading--line-height: 1.5;
+  --text-section-heading-small: 1.875rem;
+  --text-section-heading-small--line-height: 1.32;
+  --text-section-heading: 2.375rem;
+  --text-section-heading--line-height: 1.32;
+  --text-display: 4rem;
+  --text-display--line-height: 1.08;
+  --text-data-display: 5rem;
+  --text-data-display--line-height: 1;
+  --text-data-display--letter-spacing: -2.96px;
+
+  /* Co2.is Spacing & Radius */
+  --spacing-element: 16px;
+  --spacing-card: 32px;
+  --spacing-section: 64px;
+  --radius-image: 0px;
+  --radius-button: 8px;
+  --radius-card: 16px;
+  --radius-feature-card: 32px;
+  --radius-pill: 999px;
+}
+
+:root {
+  /* Core Background & Surface Variables */
+  --bg-paper-white: #ffffff;
+  --bg-soft-canvas: #f9f9f9;
+  --bg-editorial-ink: #181b22;
+  --background: var(--bg-paper-white);
+  --surface-subtle: var(--bg-soft-canvas);
+  --surface-dark: var(--bg-editorial-ink);
+
+  /* Palette Tokens */
+  --color-paper-white: #ffffff;
+  --color-editorial-ink: #181b22;
+  --color-soft-canvas: #f9f9f9;
+  --color-washed-gray: #f5f5f5;
+  --color-rule-gray: #d9d9d9;
+  --color-charcoal-surface: #1f232d;
+  --color-muted-steel: #8b8d90;
+  --color-cyan-wash: #dff9ff;
+  --color-mint-wash: #dbffe7;
+  --color-climate-blue: #4098ff;
+  --color-land-teal: #00b595;
+  --color-community-violet: #5077ff;
+  --color-market-orange: #ff7b1b;
+  --color-cross-action-purple: #a545e0;
+  --color-signal-yellow: #f8e645;
+
+  /* Typography Families */
+  --font-gt-alpina: 'Gt Alpina Standard', 'Cormorant Garamond', Georgia, serif;
+  --font-abacaxilatinweb: 'Abacaxilatinweb', 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-abacaxilatin: 'Abacaxilatin', 'Abacaxilatinweb', 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif-editorial: var(--font-gt-alpina);
+  --font-sans-editorial: var(--font-abacaxilatinweb);
+
+  /* Typography Scale Variables */
+  --font-size-meta-label: 14px;
+  --line-height-meta-label: 1.32;
+  --font-size-nav: 16px;
+  --line-height-nav: 1.32;
+  --font-size-body: 18px;
+  --line-height-body: 1.5;
+  --font-size-body-count: 18px;
+  --line-height-body-count: 1.5;
+  --font-size-eyebrow-heading: 20px;
+  --line-height-eyebrow-heading: 1.08;
+  --font-size-system-heading: 26px;
+  --line-height-system-heading: 1.5;
+  --font-size-section-heading-small: 30px;
+  --line-height-section-heading-small: 1.32;
+  --font-size-section-heading: 38px;
+  --line-height-section-heading: 1.32;
+  --font-size-display: 64px;
+  --line-height-display: 1.08;
+  --font-size-data-display: 80px;
+  --line-height-data-display: 1;
+  --tracking-data-display: -2.96px;
+
+  /* Spacing & Border Radius */
+  --spacing-unit: 8px;
+  --spacing-element: 16px;
+  --spacing-card: 32px;
+  --spacing-section: 64px;
+  --radius-image: 0px;
+  --radius-button: 8px;
+  --radius-card: 16px;
+  --radius-feature-card: 32px;
+  --radius-pill: 999px;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans-editorial);
+    background-color: var(--bg-paper-white);
+    color: var(--bg-editorial-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-paper-white);
+    color: var(--bg-editorial-ink);
+    font-family: var(--font-sans-editorial);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif-editorial);
+}
+
+.type-meta-label {
+  font-family: var(--font-abacaxilatinweb);
+  font-size: var(--font-size-meta-label);
+  font-weight: 400;
+  line-height: var(--line-height-meta-label);
+}
+
+.type-nav {
+  font-family: var(--font-abacaxilatin);
+  font-size: var(--font-size-nav);
+  font-weight: 400;
+  line-height: var(--line-height-nav);
+}
+
+.type-body {
+  font-family: var(--font-abacaxilatinweb);
+  font-size: var(--font-size-body);
+  font-weight: 400;
+  line-height: var(--line-height-body);
+}
+
+.type-body-count {
+  font-family: var(--font-abacaxilatin);
+  font-size: var(--font-size-body-count);
+  font-weight: 400;
+  line-height: var(--line-height-body-count);
+}
+
+.type-eyebrow-heading {
+  font-family: var(--font-abacaxilatinweb);
+  font-size: var(--font-size-eyebrow-heading);
+  font-weight: 400;
+  line-height: var(--line-height-eyebrow-heading);
+}
+
+.type-system-heading {
+  font-family: var(--font-abacaxilatinweb);
+  font-size: var(--font-size-system-heading);
+  font-weight: 400;
+  line-height: var(--line-height-system-heading);
+}
+
+.type-section-heading-small {
+  font-family: var(--font-gt-alpina);
+  font-size: var(--font-size-section-heading-small);
+  font-weight: 300;
+  line-height: var(--line-height-section-heading-small);
+}
+
+.type-section-heading {
+  font-family: var(--font-gt-alpina);
+  font-size: var(--font-size-section-heading);
+  font-weight: 300;
+  line-height: var(--line-height-section-heading);
+}
+
+.type-display {
+  font-family: var(--font-gt-alpina);
+  font-size: var(--font-size-display);
+  font-weight: 300;
+  line-height: var(--line-height-display);
+}
+
+.type-data-display {
+  font-family: var(--font-abacaxilatinweb);
+  font-size: var(--font-size-data-display);
+  font-weight: 400;
+  line-height: var(--line-height-data-display);
+  letter-spacing: var(--tracking-data-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes atlas-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.atlas-shimmer {
+  background: linear-gradient(
+    105deg,
+    #f5f5f5 25%,
+    #dff9ff 50%,
+    #f5f5f5 75%
+  );
+  background-size: 200% 100%;
+  animation: atlas-shimmer 2.1s ease-in-out infinite;
+}
+
+.atlas-shimmer-dark {
+  background: linear-gradient(
+    105deg,
+    rgba(255, 255, 255, 0.08) 25%,
+    rgba(223, 249, 255, 0.2) 50%,
+    rgba(255, 255, 255, 0.08) 75%
+  );
+  background-size: 200% 100%;
+  animation: atlas-shimmer 2.1s ease-in-out infinite;
+}
+
+.atlas-delay-1 {
+  animation-delay: 140ms;
+}
+
+.atlas-delay-2 {
+  animation-delay: 280ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-shimmer,
+  .atlas-shimmer-dark {
+    animation: none;
+    background-position: 0 0;
+  }
+}
+

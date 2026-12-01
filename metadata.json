@@ -1,0 +1,6 @@
+{
+  "name": "KamarGelap — Katalog Stok Film Analog",
+  "description": "Katalog interaktif dan pencari stok roll film analog 35mm & 120 lengkap dengan filter ISO dan proses kimia dalam nuansa darkroom modern.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
